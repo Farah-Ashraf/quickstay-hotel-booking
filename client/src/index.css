@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&display=swap');
+@import "tailwindcss";
+
+
+@theme{
+  --color-primary: #2563EB;
+  --color-secondary: #FBBF24;
+}
+
+/* this font family will be applied to all html elements */
+*{
+  font-family: Outfit;
+}
+
+/* custom class to add the other font family:  Playfair and make it !important so it can override the existing one*/
+.font-playfair{
+  font-family: Playfair !important;
+}
